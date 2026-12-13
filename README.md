@@ -751,6 +751,7 @@ Let's connect! Find me on [LinkedIn](https://www.linkedin.com/in/mohitkumhar)
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/mohitkumhar/leetcode_solution/tree/main/Python3/Medium/1781-sum-of-beauty-of-all-substrings/) | Medium |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/mohitkumhar/leetcode_solution/tree/main/Python3/Medium/1807-evaluate-the-bracket-pairs-of-a-string/) | Medium |
 | [1812-determine-color-of-a-chessboard-square](https://github.com/mohitkumhar/leetcode_solution/tree/main/Python3/Easy/1812-determine-color-of-a-chessboard-square/) | Easy |
+| [1844-replace-all-digits-with-characters](https://github.com/mohitkumhar/leetcode_solution/tree/main/C++/Easy/1844-replace-all-digits-with-characters/) | Easy |
 | [1871-jump-game-vii](https://github.com/mohitkumhar/leetcode_solution/tree/main/Python3/Medium/1871-jump-game-vii/) | Medium |
 | [1888-minimum-number-of-flips-to-make-the-binary-string-alternating](https://github.com/mohitkumhar/leetcode_solution/tree/main/Python3/Medium/1888-minimum-number-of-flips-to-make-the-binary-string-alternating/) | Medium |
 | [1903-largest-odd-number-in-string](https://github.com/mohitkumhar/leetcode_solution/tree/main/Python3/Easy/1903-largest-odd-number-in-string/) | Easy |
