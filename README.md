@@ -540,6 +540,7 @@ Let's connect! Find me on [LinkedIn](https://www.linkedin.com/in/mohitkumhar)
 | [1911-maximum-alternating-subsequence-sum](https://github.com/mohitkumhar/leetcode_solution/tree/main/Python3/Medium/1911-maximum-alternating-subsequence-sum/) | Medium |
 | [1937-maximum-number-of-points-with-cost](https://github.com/mohitkumhar/leetcode_solution/tree/main/Python3/Medium/1937-maximum-number-of-points-with-cost/) | Medium |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/mohitkumhar/leetcode_solution/tree/main/Python3/Medium/1976-number-of-ways-to-arrive-at-destination/) | Medium |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/mohitkumhar/leetcode_solution/tree/main/C++/Hard/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/mohitkumhar/leetcode_solution/tree/main/C++/Hard/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2163-minimum-difference-in-sums-after-removal-of-elements](https://github.com/mohitkumhar/leetcode_solution/tree/main/Python3/Hard/2163-minimum-difference-in-sums-after-removal-of-elements/) | Hard |
 | [2218-maximum-value-of-k-coins-from-piles](https://github.com/mohitkumhar/leetcode_solution/tree/main/Python3/Hard/2218-maximum-value-of-k-coins-from-piles/) | Hard |
@@ -775,6 +776,7 @@ Let's connect! Find me on [LinkedIn](https://www.linkedin.com/in/mohitkumhar)
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/mohitkumhar/leetcode_solution/tree/main/Python3/Easy/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/mohitkumhar/leetcode_solution/tree/main/1967-number-of-strings-that-appear-as-substrings-in-word/) | Easy |
 | [2024-maximize-the-confusion-of-an-exam](https://github.com/mohitkumhar/leetcode_solution/tree/main/Python3/Medium/2024-maximize-the-confusion-of-an-exam/) | Medium |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/mohitkumhar/leetcode_solution/tree/main/C++/Hard/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/mohitkumhar/leetcode_solution/tree/main/C++/Easy/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [2125-number-of-laser-beams-in-a-bank](https://github.com/mohitkumhar/leetcode_solution/tree/main/Python3/Medium/2125-number-of-laser-beams-in-a-bank/) | Medium |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/mohitkumhar/leetcode_solution/tree/main/Python3/Hard/2213-longest-substring-of-one-repeating-character/) | Hard |
