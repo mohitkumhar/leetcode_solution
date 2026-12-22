@@ -269,6 +269,7 @@ Let's connect! Find me on [LinkedIn](https://www.linkedin.com/in/mohitkumhar)
 | [2567-minimum-score-by-changing-two-elements](https://github.com/mohitkumhar/leetcode_solution/tree/main/Python3/Medium/2567-minimum-score-by-changing-two-elements/) | Medium |
 | [2597-the-number-of-beautiful-subsets](https://github.com/mohitkumhar/leetcode_solution/tree/main/Python3/Medium/2597-the-number-of-beautiful-subsets/) | Medium |
 | [2639-find-the-width-of-columns-of-a-grid](https://github.com/mohitkumhar/leetcode_solution/tree/main/Python3/Easy/2639-find-the-width-of-columns-of-a-grid/) | Easy |
+| [2742-painting-the-walls](https://github.com/mohitkumhar/leetcode_solution/tree/main/Python3/Hard/2742-painting-the-walls/) | Hard |
 | [2747-count-zero-request-servers](https://github.com/mohitkumhar/leetcode_solution/tree/main/Python3/Medium/2747-count-zero-request-servers/) | Medium |
 | [2751-robot-collisions](https://github.com/mohitkumhar/leetcode_solution/tree/main/Python3/Hard/2751-robot-collisions/) | Hard |
 | [2760-longest-even-odd-subarray-with-threshold](https://github.com/mohitkumhar/leetcode_solution/tree/main/Python3/Easy/2760-longest-even-odd-subarray-with-threshold/) | Easy |
@@ -548,6 +549,7 @@ Let's connect! Find me on [LinkedIn](https://www.linkedin.com/in/mohitkumhar)
 | [2305-fair-distribution-of-cookies](https://github.com/mohitkumhar/leetcode_solution/tree/main/Python3/Medium/2305-fair-distribution-of-cookies/) | Medium |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/mohitkumhar/leetcode_solution/tree/main/Python3/Hard/2472-maximum-number-of-non-overlapping-palindrome-substrings/) | Hard |
 | [2597-the-number-of-beautiful-subsets](https://github.com/mohitkumhar/leetcode_solution/tree/main/Python3/Medium/2597-the-number-of-beautiful-subsets/) | Medium |
+| [2742-painting-the-walls](https://github.com/mohitkumhar/leetcode_solution/tree/main/Python3/Hard/2742-painting-the-walls/) | Hard |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/mohitkumhar/leetcode_solution/tree/main/Python3/Hard/2911-minimum-changes-to-make-k-semi-palindromes/) | Hard |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/mohitkumhar/leetcode_solution/tree/main/Python3/Hard/3041-maximize-consecutive-elements-in-an-array-after-modification/) | Hard |
 | [3229-minimum-operations-to-make-array-equal-to-target](https://github.com/mohitkumhar/leetcode_solution/tree/main/Python3/Hard/3229-minimum-operations-to-make-array-equal-to-target/) | Hard |
