@@ -518,6 +518,7 @@ Let's connect! Find me on [LinkedIn](https://www.linkedin.com/in/mohitkumhar)
 | [1143-longest-common-subsequence](https://github.com/mohitkumhar/leetcode_solution/tree/main/Python3/Medium/1143-longest-common-subsequence/) | Medium |
 | [1235-maximum-profit-in-job-scheduling](https://github.com/mohitkumhar/leetcode_solution/tree/main/Python3/Hard/1235-maximum-profit-in-job-scheduling/) | Hard |
 | [1255-maximum-score-words-formed-by-letters](https://github.com/mohitkumhar/leetcode_solution/tree/main/Python3/Hard/1255-maximum-score-words-formed-by-letters/) | Hard |
+| [1269-number-of-ways-to-stay-in-the-same-place-after-some-steps](https://github.com/mohitkumhar/leetcode_solution/tree/main/Python3/Hard/1269-number-of-ways-to-stay-in-the-same-place-after-some-steps/) | Hard |
 | [1301-number-of-paths-with-max-score](https://github.com/mohitkumhar/leetcode_solution/tree/main/Python3/Hard/1301-number-of-paths-with-max-score/) | Hard |
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/mohitkumhar/leetcode_solution/tree/main/Python3/Hard/1312-minimum-insertion-steps-to-make-a-string-palindrome/) | Hard |
 | [1335-minimum-difficulty-of-a-job-schedule](https://github.com/mohitkumhar/leetcode_solution/tree/main/Python3/Hard/1335-minimum-difficulty-of-a-job-schedule/) | Hard |
