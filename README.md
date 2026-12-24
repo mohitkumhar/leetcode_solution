@@ -1169,6 +1169,7 @@ Let's connect! Find me on [LinkedIn](https://www.linkedin.com/in/mohitkumhar)
 | [0264-ugly-number-ii](https://github.com/mohitkumhar/leetcode_solution/tree/main/Python3/Medium/0264-ugly-number-ii/) | Medium |
 | [0268-missing-number](https://github.com/mohitkumhar/leetcode_solution/tree/main/Python3/Easy/0268-missing-number/) | Easy |
 | [0279-perfect-squares](https://github.com/mohitkumhar/leetcode_solution/tree/main/Python3/Medium/0279-perfect-squares/) | Medium |
+| [0319-bulb-switcher](https://github.com/mohitkumhar/leetcode_solution/tree/main/Python3/Medium/0319-bulb-switcher/) | Medium |
 | [0343-integer-break](https://github.com/mohitkumhar/leetcode_solution/tree/main/Python3/Medium/0343-integer-break/) | Medium |
 | [0368-largest-divisible-subset](https://github.com/mohitkumhar/leetcode_solution/tree/main/Python3/Medium/0368-largest-divisible-subset/) | Medium |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/mohitkumhar/leetcode_solution/tree/main/Python3/Medium/0453-minimum-moves-to-equal-array-elements/) | Medium |
@@ -2118,4 +2119,8 @@ Let's connect! Find me on [LinkedIn](https://www.linkedin.com/in/mohitkumhar)
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/mohitkumhar/leetcode_solution/tree/main/C++/Hard/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
+## Brainteaser
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0319-bulb-switcher](https://github.com/mohitkumhar/leetcode_solution/tree/main/Python3/Medium/0319-bulb-switcher/) | Medium |
 <!---LeetCode Topics End-->
