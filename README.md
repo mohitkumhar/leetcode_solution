@@ -508,6 +508,7 @@ Let's connect! Find me on [LinkedIn](https://www.linkedin.com/in/mohitkumhar)
 | [0907-sum-of-subarray-minimums](https://github.com/mohitkumhar/leetcode_solution/tree/main/Python3/Medium/0907-sum-of-subarray-minimums/) | Medium |
 | [0926-flip-string-to-monotone-increasing](https://github.com/mohitkumhar/leetcode_solution/tree/main/Python3/Medium/0926-flip-string-to-monotone-increasing/) | Medium |
 | [0931-minimum-falling-path-sum](https://github.com/mohitkumhar/leetcode_solution/tree/main/Python3/Medium/0931-minimum-falling-path-sum/) | Medium |
+| [0935-knight-dialer](https://github.com/mohitkumhar/leetcode_solution/tree/main/Python3/Medium/0935-knight-dialer/) | Medium |
 | [0940-distinct-subsequences-ii](https://github.com/mohitkumhar/leetcode_solution/tree/main/Python3/Hard/0940-distinct-subsequences-ii/) | Hard |
 | [0956-tallest-billboard](https://github.com/mohitkumhar/leetcode_solution/tree/main/Python3/Hard/0956-tallest-billboard/) | Hard |
 | [0983-minimum-cost-for-tickets](https://github.com/mohitkumhar/leetcode_solution/tree/main/Python3/Medium/0983-minimum-cost-for-tickets/) | Medium |
