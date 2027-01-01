@@ -292,6 +292,7 @@ Let's connect! Find me on [LinkedIn](https://www.linkedin.com/in/mohitkumhar)
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/mohitkumhar/leetcode_solution/tree/main/Python3/Hard/3041-maximize-consecutive-elements-in-an-array-after-modification/) | Hard |
 | [3066-minimum-operations-to-exceed-threshold-value-ii](https://github.com/mohitkumhar/leetcode_solution/tree/main/Python3/Medium/3066-minimum-operations-to-exceed-threshold-value-ii/) | Medium |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/mohitkumhar/leetcode_solution/tree/main/Python3/Easy/3069-distribute-elements-into-two-arrays-i/) | Easy |
+| [3077-maximum-strength-of-k-disjoint-subarrays](https://github.com/mohitkumhar/leetcode_solution/tree/main/Python3/Hard/3077-maximum-strength-of-k-disjoint-subarrays/) | Hard |
 | [3095-shortest-subarray-with-or-at-least-k-i](https://github.com/mohitkumhar/leetcode_solution/tree/main/Python3/Easy/3095-shortest-subarray-with-or-at-least-k-i/) | Easy |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/mohitkumhar/leetcode_solution/tree/main/Python3/Easy/3105-longest-strictly-increasing-or-strictly-decreasing-subarray/) | Easy |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/mohitkumhar/leetcode_solution/tree/main/Python3/Hard/3116-kth-smallest-amount-with-single-denomination-combination/) | Hard |
@@ -564,6 +565,7 @@ Let's connect! Find me on [LinkedIn](https://www.linkedin.com/in/mohitkumhar)
 | [2742-painting-the-walls](https://github.com/mohitkumhar/leetcode_solution/tree/main/Python3/Hard/2742-painting-the-walls/) | Hard |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/mohitkumhar/leetcode_solution/tree/main/Python3/Hard/2911-minimum-changes-to-make-k-semi-palindromes/) | Hard |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/mohitkumhar/leetcode_solution/tree/main/Python3/Hard/3041-maximize-consecutive-elements-in-an-array-after-modification/) | Hard |
+| [3077-maximum-strength-of-k-disjoint-subarrays](https://github.com/mohitkumhar/leetcode_solution/tree/main/Python3/Hard/3077-maximum-strength-of-k-disjoint-subarrays/) | Hard |
 | [3229-minimum-operations-to-make-array-equal-to-target](https://github.com/mohitkumhar/leetcode_solution/tree/main/Python3/Hard/3229-minimum-operations-to-make-array-equal-to-target/) | Hard |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/mohitkumhar/leetcode_solution/tree/main/C++/Medium/3302-find-the-lexicographically-smallest-valid-sequence/) | Medium |
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/mohitkumhar/leetcode_solution/tree/main/C++/Hard/3336-find-the-number-of-subsequences-with-equal-gcd/) | Hard |
@@ -1155,6 +1157,7 @@ Let's connect! Find me on [LinkedIn](https://www.linkedin.com/in/mohitkumhar)
 | [2381-shifting-letters-ii](https://github.com/mohitkumhar/leetcode_solution/tree/main/Python3/Medium/2381-shifting-letters-ii/) | Medium |
 | [2389-longest-subsequence-with-limited-sum](https://github.com/mohitkumhar/leetcode_solution/tree/main/Python3/Easy/2389-longest-subsequence-with-limited-sum/) | Easy |
 | [2536-increment-submatrices-by-one](https://github.com/mohitkumhar/leetcode_solution/tree/main/Python3/Medium/2536-increment-submatrices-by-one/) | Medium |
+| [3077-maximum-strength-of-k-disjoint-subarrays](https://github.com/mohitkumhar/leetcode_solution/tree/main/Python3/Hard/3077-maximum-strength-of-k-disjoint-subarrays/) | Hard |
 | [3312-sorted-gcd-pair-queries](https://github.com/mohitkumhar/leetcode_solution/tree/main/Python3/Hard/3312-sorted-gcd-pair-queries/) | Hard |
 | [3346-maximum-frequency-of-an-element-after-performing-operations-i](https://github.com/mohitkumhar/leetcode_solution/tree/main/Python3/Medium/3346-maximum-frequency-of-an-element-after-performing-operations-i/) | Medium |
 | [3347-maximum-frequency-of-an-element-after-performing-operations-ii](https://github.com/mohitkumhar/leetcode_solution/tree/main/Python3/Hard/3347-maximum-frequency-of-an-element-after-performing-operations-ii/) | Hard |
