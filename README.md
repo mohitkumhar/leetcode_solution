@@ -653,6 +653,7 @@ Let's connect! Find me on [LinkedIn](https://www.linkedin.com/in/mohitkumhar)
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/mohitkumhar/leetcode_solution/tree/main/C++/Medium/1658-minimum-operations-to-reduce-x-to-zero/) | Medium |
 | [1695-maximum-erasure-value](https://github.com/mohitkumhar/leetcode_solution/tree/main/Python3/Medium/1695-maximum-erasure-value/) | Medium |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/mohitkumhar/leetcode_solution/tree/main/Python3/Medium/1781-sum-of-beauty-of-all-substrings/) | Medium |
+| [1796-second-largest-digit-in-a-string](https://github.com/mohitkumhar/leetcode_solution/tree/main/Python3/Easy/1796-second-largest-digit-in-a-string/) | Easy |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/mohitkumhar/leetcode_solution/tree/main/Python3/Medium/1807-evaluate-the-bracket-pairs-of-a-string/) | Medium |
 | [1943-describe-the-painting](https://github.com/mohitkumhar/leetcode_solution/tree/main/Python3/Medium/1943-describe-the-painting/) | Medium |
 | [1995-count-special-quadruplets](https://github.com/mohitkumhar/leetcode_solution/tree/main/Python3/Easy/1995-count-special-quadruplets/) | Easy |
@@ -788,6 +789,7 @@ Let's connect! Find me on [LinkedIn](https://www.linkedin.com/in/mohitkumhar)
 | [1639-number-of-ways-to-form-a-target-string-given-a-dictionary](https://github.com/mohitkumhar/leetcode_solution/tree/main/Python3/Hard/1639-number-of-ways-to-form-a-target-string-given-a-dictionary/) | Hard |
 | [1758-minimum-changes-to-make-alternating-binary-string](https://github.com/mohitkumhar/leetcode_solution/tree/main/Python3/Easy/1758-minimum-changes-to-make-alternating-binary-string/) | Easy |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/mohitkumhar/leetcode_solution/tree/main/Python3/Medium/1781-sum-of-beauty-of-all-substrings/) | Medium |
+| [1796-second-largest-digit-in-a-string](https://github.com/mohitkumhar/leetcode_solution/tree/main/Python3/Easy/1796-second-largest-digit-in-a-string/) | Easy |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/mohitkumhar/leetcode_solution/tree/main/Python3/Medium/1807-evaluate-the-bracket-pairs-of-a-string/) | Medium |
 | [1812-determine-color-of-a-chessboard-square](https://github.com/mohitkumhar/leetcode_solution/tree/main/Python3/Easy/1812-determine-color-of-a-chessboard-square/) | Easy |
 | [1844-replace-all-digits-with-characters](https://github.com/mohitkumhar/leetcode_solution/tree/main/C++/Easy/1844-replace-all-digits-with-characters/) | Easy |
